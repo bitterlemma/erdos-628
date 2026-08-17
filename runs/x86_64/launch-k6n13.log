@@ -1,0 +1,13 @@
+launched 12 workers for k=6 n=13 mod=1000 at 2026-08-17T01:24:46Z
+28164 /bin/sh ./runner.sh 6 13 1000 0 12 runs
+28165 /bin/sh ./runner.sh 6 13 1000 1 12 runs
+28166 /bin/sh ./runner.sh 6 13 1000 2 12 runs
+28167 /bin/sh ./runner.sh 6 13 1000 3 12 runs
+28168 /bin/sh ./runner.sh 6 13 1000 4 12 runs
+28169 /bin/sh ./runner.sh 6 13 1000 5 12 runs
+28170 /bin/sh ./runner.sh 6 13 1000 6 12 runs
+28171 /bin/sh ./runner.sh 6 13 1000 7 12 runs
+28172 /bin/sh ./runner.sh 6 13 1000 8 12 runs
+28173 /bin/sh ./runner.sh 6 13 1000 9 12 runs
+28174 /bin/sh ./runner.sh 6 13 1000 10 12 runs
+28175 /bin/sh ./runner.sh 6 13 1000 11 12 runs

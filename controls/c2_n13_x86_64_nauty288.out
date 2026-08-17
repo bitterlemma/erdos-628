@@ -1,0 +1,4 @@
+RESULT tag=c2mp k=8 n=13 read=124380 generated=124380 kfree=114178 chi_eq_k=2543 split=2543 survivors=0 fnv1a=1eae0f5f364c1900
+RESULT tag=c2mp k=9 n=13 read=334 generated=334 kfree=269 chi_eq_k=11 split=11 survivors=0 fnv1a=31d7ca8c1afb7c44
+RESULT tag=c2mp k=10 n=13 read=7 generated=7 kfree=3 chi_eq_k=0 split=0 survivors=0 fnv1a=ee7f119b0b92d4c9
+RESULT tag=c2mp k=11 n=13 read=1 generated=1 kfree=0 chi_eq_k=0 split=0 survivors=0 fnv1a=6fe0ec64dbbddb89

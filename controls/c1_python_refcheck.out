@@ -1,0 +1,6 @@
+RESULT tag=py k=6 n=10 generated=106 kfree=44 chi_eq_k=10 split=10 survivors=0
+RESULT tag=py k=6 n=11 generated=10946 kfree=5158 chi_eq_k=1560 split=1560 survivors=0
+RESULT tag=py k=7 n=11 generated=156 kfree=92 chi_eq_k=11 split=11 survivors=0
+RESULT tag=py k=7 n=12 generated=36327 kfree=27845 chi_eq_k=2242 split=2242 survivors=0
+RESULT tag=py k=8 n=12 generated=232 kfree=167 chi_eq_k=11 split=11 survivors=0
+RESULT tag=py k=9 n=12 generated=7 kfree=3 chi_eq_k=0 split=0 survivors=0

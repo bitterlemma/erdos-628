@@ -1,0 +1,12 @@
+launched 11 workers for k=6 n=13 mod=997 at 2026-08-17T01:31:55Z
+40718 /bin/sh ./runner.sh 6 13 997 0 11 runs
+40719 /bin/sh ./runner.sh 6 13 997 1 11 runs
+40720 /bin/sh ./runner.sh 6 13 997 2 11 runs
+40721 /bin/sh ./runner.sh 6 13 997 3 11 runs
+40722 /bin/sh ./runner.sh 6 13 997 4 11 runs
+40723 /bin/sh ./runner.sh 6 13 997 5 11 runs
+40724 /bin/sh ./runner.sh 6 13 997 6 11 runs
+40725 /bin/sh ./runner.sh 6 13 997 7 11 runs
+40726 /bin/sh ./runner.sh 6 13 997 8 11 runs
+40727 /bin/sh ./runner.sh 6 13 997 9 11 runs
+40728 /bin/sh ./runner.sh 6 13 997 10 11 runs

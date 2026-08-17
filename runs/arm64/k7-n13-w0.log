@@ -1,0 +1,12 @@
+START worker=0 k=7 n=13 mod=97 nworkers=10 pid=40440 host=arm64-host date=2026-08-17T01:31:25Z
+RESULT tag=k7n13r0m97 k=7 n=13 read=939745 generated=939745 kfree=835458 chi_eq_k=72138 split=72138 survivors=0 fnv1a=481f58028a2d32ac
+RESULT tag=k7n13r10m97 k=7 n=13 read=737625 generated=737625 kfree=640625 chi_eq_k=77625 split=77625 survivors=0 fnv1a=cb590526caa9d823
+RESULT tag=k7n13r20m97 k=7 n=13 read=786673 generated=786673 kfree=694467 chi_eq_k=66430 split=66430 survivors=0 fnv1a=69f76bea1eed0c3e
+RESULT tag=k7n13r30m97 k=7 n=13 read=1101734 generated=1101734 kfree=960845 chi_eq_k=104348 split=104348 survivors=0 fnv1a=afe004d21ea9594e
+RESULT tag=k7n13r40m97 k=7 n=13 read=725681 generated=725681 kfree=645853 chi_eq_k=31928 split=31928 survivors=0 fnv1a=4c1dde93706c96f1
+RESULT tag=k7n13r50m97 k=7 n=13 read=993432 generated=993432 kfree=880805 chi_eq_k=103025 split=103025 survivors=0 fnv1a=befd9270993bc004
+RESULT tag=k7n13r60m97 k=7 n=13 read=1031901 generated=1031901 kfree=899585 chi_eq_k=88272 split=88272 survivors=0 fnv1a=cda56ebbe11fe65b
+RESULT tag=k7n13r70m97 k=7 n=13 read=809679 generated=809679 kfree=727620 chi_eq_k=59276 split=59276 survivors=0 fnv1a=c6df22686a6aa3f4
+RESULT tag=k7n13r80m97 k=7 n=13 read=810868 generated=810868 kfree=710661 chi_eq_k=49232 split=49232 survivors=0 fnv1a=045f495145070420
+RESULT tag=k7n13r90m97 k=7 n=13 read=716643 generated=716643 kfree=624291 chi_eq_k=44127 split=44127 survivors=0 fnv1a=0977cc24acbbea74
+DONE worker=0 date=2026-08-17T01:31:36Z

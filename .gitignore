@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+dcscan
+.DS_Store

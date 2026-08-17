@@ -1,0 +1,15 @@
+RESULT tag=c1 k=6 n=8 read=1 generated=1 kfree=0 chi_eq_k=0 split=0 survivors=0 fnv1a=012a63cd3784044d
+RESULT tag=c1 k=6 n=9 read=5 generated=5 kfree=1 chi_eq_k=0 split=0 survivors=0 fnv1a=ee7df38675f90cf0
+RESULT tag=c1 k=6 n=10 read=106 generated=106 kfree=44 chi_eq_k=10 split=10 survivors=0 fnv1a=34a00afe335ca695
+RESULT tag=c1 k=6 n=11 read=10946 generated=10946 kfree=5158 chi_eq_k=1560 split=1560 survivors=0 fnv1a=5ef2c1d3c769fd02
+RESULT tag=c1 k=6 n=12 read=7808882 generated=7808882 kfree=4569560 chi_eq_k=1379838 split=1379838 survivors=0 fnv1a=f0cc4529ee6f9b26
+RESULT tag=c1 k=7 n=9 read=1 generated=1 kfree=0 chi_eq_k=0 split=0 survivors=0 fnv1a=8f1450a2ca13a8a9
+RESULT tag=c1 k=7 n=10 read=6 generated=6 kfree=2 chi_eq_k=0 split=0 survivors=0 fnv1a=3b4b67b3edfd3537
+RESULT tag=c1 k=7 n=11 read=156 generated=156 kfree=92 chi_eq_k=11 split=11 survivors=0 fnv1a=59f064f45e70752c
+RESULT tag=c1 k=7 n=12 read=36327 generated=36327 kfree=27845 chi_eq_k=2242 split=2242 survivors=0 fnv1a=4aa90f37475fb700
+RESULT tag=c1 k=8 n=10 read=1 generated=1 kfree=0 chi_eq_k=0 split=0 survivors=0 fnv1a=38e28644b4246509
+RESULT tag=c1 k=8 n=11 read=6 generated=6 kfree=2 chi_eq_k=0 split=0 survivors=0 fnv1a=f8604862e8a8672d
+RESULT tag=c1 k=8 n=12 read=232 generated=232 kfree=167 chi_eq_k=11 split=11 survivors=0 fnv1a=9d304674dc443623
+RESULT tag=c1 k=9 n=11 read=1 generated=1 kfree=0 chi_eq_k=0 split=0 survivors=0 fnv1a=a7b0dca7277aec50
+RESULT tag=c1 k=9 n=12 read=7 generated=7 kfree=3 chi_eq_k=0 split=0 survivors=0 fnv1a=1106d36497efe4e6
+RESULT tag=c1 k=10 n=12 read=1 generated=1 kfree=0 chi_eq_k=0 split=0 survivors=0 fnv1a=49de74b45296007e
